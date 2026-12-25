@@ -44,7 +44,7 @@ export default function Footer() {
             <p className="text-xs">
               Hand-coded with React & Tailwind CSS —{' '}
               <a
-                href="https://github.com/tzirljacobs/dev-portfolio"
+                href="https://github.com/tzirljacobs/tzirlportfolio"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-accent transition-colors underline"

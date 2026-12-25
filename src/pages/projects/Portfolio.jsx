@@ -39,7 +39,7 @@ export default function Portfolio() {
       'Responsive Design',
     ],
     liveLinkText: 'View source on GitHub',
-    liveLink: 'https://github.com/tzirljacobs/dev-portfolio',
+    liveLink: 'https://github.com/tzirljacobs/tzirlportfolio',
 
   };
 
