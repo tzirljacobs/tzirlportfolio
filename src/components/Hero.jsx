@@ -7,7 +7,7 @@ export default function Hero(){
       <div>
         <p className="eyebrow">Full-stack developer</p>
         <h1>I design interfaces<br/>and <em>build the apps</em><br/>behind them.</h1>
-        <p className="lede">At SwiftMobile Solutions, I build for web, iOS and Android. My background in art and UX shapes how I design each screen and how people move between them.</p>
+        <p className="lede">I design and build web, iOS and Android apps. My background in art and UX guides the layout of each screen. I also write the code that connects those screens to APIs and databases.</p>
         <div className="flex flex-wrap items-center gap-5">
           <a className="explore" href="#work">Explore my work ↓</a>
           <Link className="underline" to="/contact">Get in touch</Link>
@@ -19,8 +19,8 @@ export default function Hero(){
       </a>
     </section>
     <div className="numbers">
-      <span><strong>3 years</strong> at SwiftMobile</span>
-      <span><strong>~30</strong> repositories</span>
+      <span><strong>3 years</strong> in software development</span>
+      <span><strong>UX/UI</strong> design and prototyping</span>
       <span><strong>3 platforms</strong> Web, iOS and Android</span>
     </div>
   </div>;
