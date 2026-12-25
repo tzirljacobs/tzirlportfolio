@@ -83,7 +83,7 @@ export default function About() {
                 SwiftMobile Solutions · Full-stack and mobile development
               </h3>
               <p className="text-slate-600 mb-4">
-                For the past three years I’ve worked at SwiftMobile Solutions across a codebase spanning around 30 repositories. My work includes two corporate websites and the Widely VoIP app. I also completed the UX Career Accelerator at King’s College London.
+                For the past three years I’ve worked at SwiftMobile Solutions across a codebase spanning around 30 repositories. I work with SQL and REST APIs across web and mobile projects. My work includes two corporate websites and the Widely VoIP app. I also completed the UX Career Accelerator at King’s College London.
               </p>
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">

@@ -104,7 +104,7 @@ export function Work() {
     <section className="max-w-5xl mx-auto py-12 px-4 text-navy">
       <h2 className="text-3xl font-semibold">My work at SwiftMobile Solutions</h2>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
-        Over three years, I’ve worked across the web and mobile codebase, which spans around 30 repositories.
+        I use SQL to query data and work with REST APIs to connect applications to backend services. Our web and mobile codebase spans around 30 repositories.
       </p>
       <div className="grid md:grid-cols-3 gap-5">
         {work.map(({ title, area, description, links }) => (

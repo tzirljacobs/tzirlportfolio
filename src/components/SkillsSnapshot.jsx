@@ -23,7 +23,8 @@ export default function SkillsSnapshot() {
             <h3 className="font-semibold mb-2">Backend</h3>
             <div className="text-sm text-center space-y-1">
               <p>Python</p>
-              <p>PostgreSQL</p>
+              <p>SQL · PostgreSQL</p>
+              <p>REST APIs</p>
               <p>Node.js</p>
             </div>
           </div>
