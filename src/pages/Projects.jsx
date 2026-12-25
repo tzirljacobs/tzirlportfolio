@@ -1,25 +1,11 @@
 import { Development } from '../components/SkillsSnapshot';
-import DemoInvite from '../components/DemoInvite';
+
 import { designPortfolio } from '../portfolioLinks';
 import React from 'react';
 import { Link } from 'react-router-dom';
 
 export default function Projects() {
   const projects = [
-    {
-      title: 'AI UX/UI Tool Comparator',
-      description:
-        'Search AI design tools by task and price, then export a shortlist as a CSV file.',
-      technologies: 'HTML · CSS · JavaScript',
-      link: '/projects/ai-comparator',
-    },
-    {
-      title: 'CycleAway Rental App',
-      description:
-        'A full-stack bike rental app. Try a booking with sample data and simulated checkout, then cancel it or reset the demo.',
-      technologies: 'React · Supabase · PostgreSQL',
-      link: '/projects/cycleaway',
-    },
     {
       title: 'Creative Navy UX Team Project',
       description:
@@ -102,6 +88,50 @@ const work = [
 export function Work() {
   return (
     <section id="work" className="py-12 text-navy">
+      <h2 className="text-3xl font-semibold mb-6">Featured projects</h2>
+      <div className="grid md:grid-cols-2 gap-6">
+        {[
+          {
+            name: 'CycleAway', slug: 'cycleaway', image: 'demo',
+            url: 'https://cycleaway.vercel.app/demo', action: 'Try the live demo',
+            detail: 'Book a bike, try checkout and reset your booking. The demo uses sample data and needs no personal details or payment.',
+          },
+          {
+            name: 'AI design tool comparator', slug: 'ai-comparator', image: 'main',
+            url: 'https://ai-design-tools-comparator.vercel.app/', action: 'Explore the tools',
+            detail: 'Find design tools by task and price, compare options and export a shortlist to share with your team.',
+          },
+        ].map(({name, slug, image, url, action, detail}) => (
+          <article key={slug} className="flex flex-col border border-slate-200 bg-white overflow-hidden">
+            <img src={`/projects/${slug}/${image}.jpg`} alt={name + ' interface'} className="w-full aspect-video object-cover object-top"/>
+            <div className="p-6 flex flex-col flex-1">
+              <h3 className="text-2xl font-semibold">{name}</h3>
+              <p className="my-4 text-slate-700 flex-1">{detail}</p>
+              <div className="flex flex-wrap items-center gap-4">
+                <a className="explore" href={url}>{action} ↗</a>
+                <Link className="underline" to={'/projects/' + slug} aria-label={name + ' project details'}>Project details</Link>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+      <section className="my-10 grid md:grid-cols-2 gap-6">
+        <div className="rounded-2xl p-7 bg-[#f5e6dc]">
+          <p className="eyebrow">Visual design</p>
+          <h2 className="text-2xl font-semibold mt-3">Graphic &amp; web design</h2>
+          <p className="my-4">I bring my background in graphic design to typography, colour and layout. Alongside custom development, I’ve built a complete website in WordPress and helped update a Wix site.</p>
+          <Link className="underline font-semibold" to="/about#fine-art">My fine art background →</Link>
+        </div>
+        <div className="rounded-2xl p-7 bg-[#e3e8f3]">
+          <p className="eyebrow">UX research &amp; design</p>
+          <h2 className="text-2xl font-semibold mt-3">From research to prototype</h2>
+          <p className="my-4">Explore how I turn user research into personas, map journeys and test designs with interactive prototypes.</p>
+          <div className="flex gap-4 flex-wrap font-semibold underline">
+            <a href={designPortfolio}>View UX portfolio ↗</a>
+            <Link to="/projects/kings-ux">Creative Navy case study →</Link>
+          </div>
+        </div>
+      </section>
       <h2 className="text-3xl font-semibold">My work at SwiftMobile Solutions</h2>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
         I design and build features for Widely and Swiftcom across web, Android and iOS. My work spans UX/UI design, React, Python, SQL and REST APIs in a codebase of around 30 repositories.
@@ -123,23 +153,6 @@ export function Work() {
         ))}
       </div>
       <div className="mt-6"><Development /></div>
-      <section className="my-8 grid md:grid-cols-2 gap-6">
-        <div className="rounded-2xl p-7 bg-[#f5e6dc]">
-          <p className="eyebrow">Visual design</p>
-          <h2 className="text-3xl font-semibold mt-3">Graphic &amp; web design</h2>
-          <p className="my-4">I bring my background in graphic design to typography, colour and layout. Alongside custom development, I’ve built a complete website in WordPress and helped update a Wix site.</p>
-          <a href={designPortfolio} className="underline font-semibold">Explore my UX portfolio on Canva ↗</a>
-        </div>
-        <Link to="/projects/ai-comparator" className="rounded-2xl p-6 bg-[#e3e8f3]">
-          <img loading="lazy" className="rounded-lg w-full h-40 object-cover object-top" src="/projects/ai-comparator/main.jpg" alt="AI design tools filtered by stage and price"/>
-          <span className="block font-semibold mt-4">AI design tool comparator →</span>
-        </Link>
-      </section>
-      <DemoInvite />
-      <div className="flex flex-wrap gap-5 mt-6">
-
-      <Link to="/projects/cycleaway" className="underline">CycleAway project details</Link>
-      </div>
     </section>
   );
 }

@@ -14,8 +14,12 @@ import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer';
 
 function App() {
-  const { pathname } = useLocation();
-  React.useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  const { pathname, hash } = useLocation();
+  React.useEffect(() => {
+    const section = hash && document.getElementById(hash.slice(1));
+    if (section) section.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, [pathname, hash]);
   return (
     <>
       <Navbar />
