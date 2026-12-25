@@ -9,8 +9,8 @@ export default function Projects() {
     {
       title: 'AI UX/UI Tool Comparator',
       description:
-        'A comprehensive comparison platform for AI-powered UX/UI tools, helping designers choose the right solutions for their workflow.',
-      technologies: 'React · Modern JS · Tailwind CSS',
+        'Search AI design tools by task and price, then export a shortlist as a CSV file.',
+      technologies: 'HTML · CSS · JavaScript',
       link: '/projects/ai-comparator',
     },
     {

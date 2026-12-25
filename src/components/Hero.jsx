@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 export default function Hero() {
   return (
     <section
-      className="relative bg-cover bg-center text-white py-20 md:py-32"
+      className="relative bg-cover bg-center text-white py-12 md:py-20"
       style={{ backgroundImage: "url('/bg-tech.jpg')" }}
     >
       {/* Transparent overlay */}
@@ -16,9 +16,25 @@ export default function Hero() {
           Tzirl Jacobs
         </h1>
 
-        <p className="text-xl md:text-2xl text-softwhite mb-8 max-w-2xl mx-auto">
-          Full-stack and mobile developer at SwiftMobile Solutions. I build for the web, Android and iOS with a background in UX design.
+        <p className="text-2xl md:text-3xl font-semibold text-accent mb-4">
+          Full-stack developer
         </p>
+        <p className="text-lg leading-relaxed mb-7 max-w-2xl mx-auto">
+          I build web and mobile applications at SwiftMobile Solutions, from corporate websites to the Widely calling app.
+          I draw on my UX design background to make interfaces easier to use and work with AI tools to debug and test code.
+        </p>
+        <dl className="grid grid-cols-3 border-y border-white/30 divide-x divide-white/30 py-4 mb-7">
+          {[
+            ['3 years', 'At SwiftMobile Solutions'],
+            ['Around 30', 'Repositories in our codebase'],
+            ['3 platforms', 'Web, iOS and Android'],
+          ].map(([value, label]) => (
+            <div key={label} className="flex flex-col-reverse justify-end px-1">
+              <dt className="text-xs sm:text-sm mt-1">{label}</dt>
+              <dd className="font-semibold sm:text-xl">{value}</dd>
+            </div>
+          ))}
+        </dl>
 
         <div className="flex flex-wrap justify-center gap-4">
           <Link
