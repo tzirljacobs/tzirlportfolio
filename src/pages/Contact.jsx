@@ -15,8 +15,8 @@ export default function Contact() {
 
       <div className="grid md:grid-cols-2 gap-8 mb-12">
         {/* Contact Cards */}
-        <div className="bg-softwhite p-8 rounded-lg hover:shadow-md transition-shadow">
-          <div className="flex items-start gap-4">
+        <div className="bg-white p-4 sm:p-8 rounded-lg hover:shadow-md transition-shadow">
+          <div className="flex flex-col sm:flex-row items-start gap-4">
             <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
               <Mail size={24} className="text-accent" />
             </div>
@@ -35,8 +35,8 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="bg-softwhite p-8 rounded-lg hover:shadow-md transition-shadow">
-          <div className="flex items-start gap-4">
+        <div className="bg-white p-4 sm:p-8 rounded-lg hover:shadow-md transition-shadow">
+          <div className="flex flex-col sm:flex-row items-start gap-4">
             <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
               <Linkedin size={24} className="text-accent" />
             </div>
@@ -57,8 +57,8 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="bg-softwhite p-8 rounded-lg hover:shadow-md transition-shadow">
-          <div className="flex items-start gap-4">
+        <div className="bg-white p-4 sm:p-8 rounded-lg hover:shadow-md transition-shadow">
+          <div className="flex flex-col sm:flex-row items-start gap-4">
             <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
               <Github size={24} className="text-accent" />
             </div>
@@ -79,8 +79,8 @@ export default function Contact() {
           </div>
         </div>
 
-        <div className="bg-softwhite p-8 rounded-lg hover:shadow-md transition-shadow">
-          <div className="flex items-start gap-4">
+        <div className="bg-white p-4 sm:p-8 rounded-lg hover:shadow-md transition-shadow">
+          <div className="flex flex-col sm:flex-row items-start gap-4">
             <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
               <Clock size={24} className="text-accent" />
             </div>

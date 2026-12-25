@@ -6,7 +6,7 @@ import { Work } from './Projects';
 export default function Home() {
   return <>
     <Hero />
-    <Work />
+    <div className="frame"><Work /></div>
     <SkillsSnapshot />
   </>;
 }

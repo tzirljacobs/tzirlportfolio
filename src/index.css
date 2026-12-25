@@ -21,3 +21,44 @@
 .animate-spin {
   animation: spin 1s linear infinite;
 }
+
+body {background:#faf9f3;color:#073e42;font-family:Arial,sans-serif}
+.frame{width:min(1100px,89%);margin-inline:auto}
+.mast,.numbers,.showcase span{display:flex;align-items:center;justify-content:space-between}
+.mast,.numbers{padding:23px 0;border-bottom:1px solid #b9cbc7;font-size:14px;gap:24px}
+.signature,.numbers strong{font:bold 24px Georgia,serif;letter-spacing:-1px}
+.signature{margin-right:auto}
+.mast a:not(.signature):is(:hover,[aria-current]){text-decoration:underline;text-underline-offset:6px}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:68px 0}
+.eyebrow{font:bold 12px Arial;letter-spacing:2px;color:#16665b;text-transform:uppercase}
+.intro h1{font:600 min(5vw,64px)/1.02 Arial;letter-spacing:-.06em;margin:22px 0}
+.intro em{font:italic 1.05em Georgia,serif;color:#167366;letter-spacing:-.055em}
+.lede{font-size:18px;line-height:1.55;max-width:455px;color:#365653;margin-bottom:30px}
+.explore{font:bold 15px Arial;border-radius:40px;background:#073e42;color:white;padding:16px 24px}
+.explore:hover{background:#167366}
+.showcase{display:block;min-width:0;background:#b6e3d7;border-radius:24px;overflow:hidden;padding:42px 0 25px}
+.showcase img{width:95%;margin-left:8%;box-shadow:0 12px 30px #14463e38;border-radius:10px;transform:rotate(-4deg)}
+.showcase span{margin:38px 24px 0;font-weight:bold}
+.numbers{border-top:1px solid #b9cbc7;flex-wrap:wrap}
+.numbers strong{margin-right:7px}
+#work{scroll-margin-top:10px}
+#work h2,.text-navy:is(h1,h2){letter-spacing:-.035em}
+#work article{border-top:0;border-radius:18px;box-shadow:none}
+#work article a, u, .underline{text-underline-offset:4px}
+.text-accent:not(svg){color:#12675e}
+.bg-navy .text-accent{color:#b6e3d7}
+:focus-visible{outline:3px solid #ba541d;outline-offset:4px}
+@media(prefers-reduced-motion:no-preference){
+  .showcase img{transition:transform .35s}
+  .showcase:is(:hover,:focus-visible) img{transform:rotate(-1deg)}
+}
+@media(max-width:800px){
+  .intro{display:block;padding:32px 0}
+  .intro h1{font-size:min(11.4vw,64px)}
+  .showcase{margin-top:30px;padding-top:24px}
+  .mast{gap:clamp(9px,3vw,20px);font-size:13px;padding:18px 0}
+  .signature{font-size:clamp(18px,5.8vw,24px)}
+  .lede{font-size:16px}
+  .numbers{gap:14px}
+  .showcase span{font-size:14px;margin:24px 16px 0}
+}

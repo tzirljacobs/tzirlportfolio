@@ -101,7 +101,7 @@ const work = [
 
 export function Work() {
   return (
-    <section className="max-w-5xl mx-auto py-12 px-4 text-navy">
+    <section id="work" className="py-12 text-navy">
       <h2 className="text-3xl font-semibold">My work at SwiftMobile Solutions</h2>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
         I design and build features for Widely and Swiftcom across web, Android and iOS. My work spans UX/UI design, React, Python, SQL and REST APIs in a codebase of around 30 repositories.
@@ -123,10 +123,21 @@ export function Work() {
         ))}
       </div>
       <div className="mt-6"><Development /></div>
+      <section className="my-8 grid md:grid-cols-2 gap-6">
+        <div className="rounded-2xl p-7 bg-[#f5e6dc]">
+          <p className="eyebrow">Visual design</p>
+          <h2 className="text-3xl font-semibold mt-3">Graphic &amp; web design</h2>
+          <p className="my-4">I love working with typography, colour and layout. Alongside coding, I design graphics and build websites with WordPress and Wix.</p>
+          <a href={designPortfolio} className="underline font-semibold">Explore my UX portfolio on Canva ↗</a>
+        </div>
+        <Link to="/projects/ai-comparator" className="rounded-2xl p-6 bg-[#e3e8f3]">
+          <img loading="lazy" className="rounded-lg w-full h-40 object-cover object-top" src="/projects/ai-comparator/main.jpg" alt="AI design tools filtered by stage and price"/>
+          <span className="block font-semibold mt-4">AI design tool comparator →</span>
+        </Link>
+      </section>
       <DemoInvite />
       <div className="flex flex-wrap gap-5 mt-6">
-      <a href={designPortfolio} target="_blank" rel="noopener noreferrer" className="underline">UX portfolio on Canva ↗</a>
-      <Link to="/projects/ai-comparator" className="underline">AI tool comparator</Link>
+
       <Link to="/projects/cycleaway" className="underline">CycleAway project details</Link>
       </div>
     </section>
