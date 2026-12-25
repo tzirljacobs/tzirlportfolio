@@ -1,3 +1,4 @@
+import MatrixEH from './pages/projects/MatrixEH';
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Home from './pages/Home.jsx';
@@ -28,7 +29,7 @@ function App() {
         <Route path="/about" element={<About />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/projects/cycleaway" element={<CycleAway />} />
-        <Route path="/projects/matrixeh" element={<Navigate replace to="/projects" />} />
+        <Route path="/projects/matrixeh" element={<MatrixEH />} />
         <Route path="/projects/kings-ux" element={<KingsUX />} />
         <Route path="/projects/ux-case-study" element={<UXCaseStudy />} />
         <Route path="/projects/portfolio" element={<Portfolio />} />{' '}

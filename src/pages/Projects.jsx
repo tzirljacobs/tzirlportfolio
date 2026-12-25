@@ -1,6 +1,6 @@
 import { Development } from '../components/SkillsSnapshot';
 
-import { designPortfolio } from '../portfolioLinks';
+import GraphicGallery from '../components/GraphicGallery';
 import React from 'react';
 import { Link } from 'react-router-dom';
 
@@ -14,7 +14,7 @@ export default function Projects() {
       link: '/projects/kings-ux',
     },
     {
-      title: 'UX Case Study Series',
+      title: 'HabitHero · UX case study',
       description:
         'A comprehensive portfolio showcasing the complete UX design process across three key phases.',
       technologies: 'UX Process · Personas · Prototyping · Testing',
@@ -115,22 +115,30 @@ export function Work() {
           </article>
         ))}
       </div>
+      <GraphicGallery />
       <section className="my-10 grid md:grid-cols-2 gap-6">
         <div className="rounded-2xl p-7 bg-[#f5e6dc]">
           <p className="eyebrow">Visual design</p>
-          <h2 className="text-2xl font-semibold mt-3">Graphic &amp; web design</h2>
+          <h2 className="text-2xl font-semibold mt-3">Building a WordPress site</h2>
           <p className="my-4">I bring my background in graphic design to typography, colour and layout. Alongside custom development, I’ve built a complete website in WordPress and helped update a Wix site.</p>
-          <Link className="underline font-semibold" to="/about#fine-art">My fine art background →</Link>
+          <Link className="block underline font-semibold mb-3" to="/projects/matrixeh">See the MatrixEH case study →</Link>
+          <Link className="underline" to="/about#fine-art">Explore my fine art background →</Link>
         </div>
         <div className="rounded-2xl p-7 bg-[#e3e8f3]">
           <p className="eyebrow">UX research &amp; design</p>
-          <h2 className="text-2xl font-semibold mt-3">From research to prototype</h2>
-          <p className="my-4">Explore how I turn user research into personas, map journeys and test designs with interactive prototypes.</p>
+          <h2 className="text-2xl font-semibold mt-3">HabitHero</h2>
+          <p className="my-4">What happens to a draft when you tap Cancel? A fitness app prototype revealed how a single button label can leave people guessing.</p>
           <div className="flex gap-4 flex-wrap font-semibold underline">
-            <a href={designPortfolio}>View UX portfolio ↗</a>
+            <Link to="/projects/ux-case-study">Explore HabitHero →</Link>
             <Link to="/projects/kings-ux">Creative Navy case study →</Link>
           </div>
         </div>
+      </section>
+      <section className="mb-12 border-y border-teal-900/20 py-8">
+        <p className="eyebrow">Published writing · Medium</p>
+        <h2 className="mt-3 mb-4 font-serif text-3xl">Can Facebook predict what you will eat tomorrow?</h2>
+        <p className="max-w-2xl mb-4">In a one-week design sprint, I explored how people understand what appears in their Facebook feed and sketched ways to make those controls easier to find.</p>
+        <a className="font-semibold underline" href="https://medium.com/@tzirljacobs/can-facebook-predict-what-you-will-eat-tomorrow-f001269c87dd">Read on Medium ↗</a>
       </section>
       <h2 className="text-3xl font-semibold">My work at SwiftMobile Solutions</h2>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
