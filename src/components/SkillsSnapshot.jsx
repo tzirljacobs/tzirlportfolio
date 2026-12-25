@@ -36,7 +36,7 @@ export default function SkillsSnapshot() {
               <p>Figma</p>
               <p>UX Research</p>
               <p>Wireframing</p>
-              <p>WordPress · Wix</p>
+              <p>WordPress</p>
             </div>
           </div>
 

@@ -127,7 +127,7 @@ export function Work() {
         <div className="rounded-2xl p-7 bg-[#f5e6dc]">
           <p className="eyebrow">Visual design</p>
           <h2 className="text-3xl font-semibold mt-3">Graphic &amp; web design</h2>
-          <p className="my-4">I love working with typography, colour and layout. Alongside coding, I design graphics and build websites with WordPress and Wix.</p>
+          <p className="my-4">I bring my background in graphic design to typography, colour and layout. Alongside custom development, I’ve built a complete website in WordPress and helped update a Wix site.</p>
           <a href={designPortfolio} className="underline font-semibold">Explore my UX portfolio on Canva ↗</a>
         </div>
         <Link to="/projects/ai-comparator" className="rounded-2xl p-6 bg-[#e3e8f3]">
