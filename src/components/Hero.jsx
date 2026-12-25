@@ -17,11 +17,12 @@ export default function Hero() {
         </h1>
 
         <p className="text-2xl md:text-3xl font-semibold text-accent mb-4">
-          Full-stack developer
+          Full-Stack Developer with a Creative Edge
         </p>
+        <p className="font-semibold mb-4">Web &amp; Mobile Development · UX/UI Design · AI-Assisted Development</p>
         <p className="text-lg leading-relaxed mb-7 max-w-2xl mx-auto">
-          I build web and mobile applications at SwiftMobile Solutions, from corporate websites to the Widely calling app.
-          I draw on my UX design background to make interfaces easier to use and work with AI tools to debug and test code.
+          I combine three years of software development experience with a background in art and design.
+          I design interfaces, build them in React and native mobile code, and connect them to Python services and databases.
         </p>
         <dl className="grid grid-cols-3 border-y border-white/30 divide-x divide-white/30 py-4 mb-7">
           {[

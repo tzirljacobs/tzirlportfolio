@@ -18,22 +18,13 @@ export default function About() {
           <h1 className="text-4xl font-bold text-navy mb-6">About Me</h1>
           <div className="space-y-4 text-lg text-slate-700">
             <p>
-              My unique journey to web development started in education, where I
-              spent years developing curricula and heading the Art Department at
-              a UK secondary school. This experience honed my eye for design and
-              ability to break down complex concepts into manageable parts.
+              I’m a full-stack developer at SwiftMobile Solutions. My favourite part of the job is taking a screen from the first design through to working code, then testing how it feels to use.
             </p>
             <p>
-              As Head of Department, I developed strong project management
-              skills and a deep understanding of user needs - skills that
-              translate perfectly into my current role as a Full Stack Developer
-              with UX expertise.
+              Before moving into software, I headed the Art Department at a UK secondary school. Teaching taught me to break complex ideas into clear steps. I use that same skill when I design a user journey.
             </p>
             <p>
-              Today, I combine my educational background with technical skills
-              to create intuitive, user-centered web applications. My approach
-              merges analytical thinking with creative problem-solving, enhanced
-              by modern development tools and AI technologies.
+              I completed the UX Career Accelerator at King’s College London. Today I combine that training with hands-on development across web, Android and iOS.
             </p>
           </div>
         </div>
@@ -80,22 +71,26 @@ export default function About() {
             </div>
             <div>
               <h3 className="text-xl font-semibold text-navy mb-2">
-                SwiftMobile Solutions · Full-stack and mobile development
+                SwiftMobile Solutions · Full-Stack Developer
               </h3>
               <p className="text-slate-600 mb-4">
-                For the past three years I’ve worked at SwiftMobile Solutions across a codebase spanning around 30 repositories. I work with SQL and REST APIs across web and mobile projects. My work includes two corporate websites and the Widely VoIP app. I also completed the UX Career Accelerator at King’s College London.
+                For the past three years I’ve worked on Widely and Swiftcom products in a codebase spanning around 30 repositories. I contribute to mobile apps, corporate websites and customer portals.
               </p>
-              <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">
-                  React
-                </span>
-                <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">
-                  Node.js
-                </span>
-                <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">
-                  UX Design
-                </span>
-              </div>
+              <dl className="space-y-4 text-slate-700">
+                {[
+                  ['Frontend and UX/UI', 'I design user journeys and build responsive interfaces with React and JavaScript.'],
+                  ['Backend development', 'I work with Python, SQL and REST APIs to connect interfaces to services and data.'],
+                  ['Mobile development', 'I write Swift in Xcode for iOS and Kotlin in Android Studio for Android.'],
+                  ['Quality assurance', 'I test new features, investigate bugs and fix issues in existing code.'],
+                  ['App store releases', 'I helped prepare submissions for Google Play and the Apple App Store, including recording demonstrations of the apps.'],
+                  ['Startup operations', 'I also helped the team set up its Amazon Seller account.'],
+                ].map(([area, detail]) => (
+                  <div key={area}>
+                    <dt className="font-semibold text-navy">{area}</dt>
+                    <dd>{detail}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
           </div>
 
@@ -196,38 +191,22 @@ export default function About() {
         </div>
       </div>
 
-      {/* Approach Section */}
-      <div>
-        <h2 className="text-2xl font-bold text-navy mb-8">My Approach</h2>
-        <div className="grid md:grid-cols-3 gap-6">
-          <div className="p-6 bg-softwhite rounded-lg hover:shadow-md transition-shadow">
-            <Code2 size={24} className="text-accent mb-4" />
-            <h3 className="font-semibold mb-2">Technical Excellence</h3>
-            <p className="text-slate-600 text-sm">
-              Combining modern development practices with educational expertise
-              to create clear, maintainable solutions that solve real problems.
-            </p>
-          </div>
-
-          <div className="p-6 bg-softwhite rounded-lg hover:shadow-md transition-shadow">
-            <Lightbulb size={24} className="text-accent mb-4" />
-            <h3 className="font-semibold mb-2">Creative Problem-Solving</h3>
-            <p className="text-slate-600 text-sm">
-              Applying artistic background and teaching experience to approach
-              technical challenges with creativity and user empathy.
-            </p>
-          </div>
-
-          <div className="p-6 bg-softwhite rounded-lg hover:shadow-md transition-shadow">
-            <BookOpen size={24} className="text-accent mb-4" />
-            <h3 className="font-semibold mb-2">User-Focused</h3>
-            <p className="text-slate-600 text-sm">
-              Drawing on years of educational experience to create intuitive,
-              accessible digital solutions that truly serve user needs.
-            </p>
-          </div>
+      <section>
+        <h2 className="text-2xl font-bold text-navy mb-6">What makes me different</h2>
+        <div className="grid md:grid-cols-2 gap-5">
+          {[
+            ['Creative thinking', 'My art background shapes how I use spacing, contrast and visual hierarchy to guide people through a screen.'],
+            ['Technical depth', 'I can follow a feature from a button on a phone through an API call to the database behind it.'],
+            ['Versatility', 'Working in a startup has taken me from designing interfaces to debugging code and supporting app releases.'],
+            ['AI-assisted development', 'I use AI tools to prototype ideas, investigate bugs and test how changes affect the user experience.'],
+          ].map(([title, detail]) => (
+            <div key={title} className="p-6 bg-softwhite rounded-lg">
+              <h3 className="font-semibold text-navy mb-2">{title}</h3>
+              <p className="text-slate-700">{detail}</p>
+            </div>
+          ))}
         </div>
-      </div>
+      </section>
     </div>
   );
 }
