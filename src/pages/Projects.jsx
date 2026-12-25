@@ -14,7 +14,7 @@ export default function Projects() {
     {
       title: 'CycleAway Rental App',
       description:
-        'A full-stack React app for managing cycle rentals with real-time dashboards, payment processing, and asset tracking.',
+        'A full-stack bike rental app. Try a booking with sample data and simulated checkout, then cancel it or reset the demo.',
       technologies: 'React · Supabase · PostgreSQL',
       link: '/projects/cycleaway',
     },
@@ -123,7 +123,8 @@ export function Work() {
       <div className="flex flex-wrap gap-5 mt-6">
       <a href={designPortfolio} target="_blank" rel="noopener noreferrer" className="underline">UX portfolio on Canva ↗</a>
       <Link to="/projects/ai-comparator" className="underline">AI tool comparator</Link>
-      <Link to="/projects/cycleaway" className="underline">CycleAway</Link>
+      <a href="https://cycleaway.vercel.app/demo" className="underline">Try CycleAway ↗</a>
+      <Link to="/projects/cycleaway" className="underline">CycleAway project details</Link>
       </div>
     </section>
   );
