@@ -1,3 +1,4 @@
+import { Development } from '../components/SkillsSnapshot';
 import React from 'react';
 import {
   Code2,
@@ -65,6 +66,7 @@ export default function About() {
         </div>
       </div>
 
+      <div className="mb-16"><Development /></div>
       {/* Journey Timeline */}
       <div className="mb-16">
         <h2 className="text-2xl font-bold text-navy mb-8">My Journey</h2>
@@ -81,9 +83,7 @@ export default function About() {
                 SwiftMobile Solutions · Full-stack and mobile development
               </h3>
               <p className="text-slate-600 mb-4">
-                For the past three years I’ve worked at SwiftMobile Solutions across a codebase spanning around 30 repositories. My work includes two corporate websites and the Widely VoIP app. I use Android Studio and Xcode for mobile development, alongside my full-stack web work. I also completed the UX Career Accelerator at King’s College London. Recently
-                completed the UX Career Accelerator at King's College London to
-                deepen my understanding of user experience design.
+                For the past three years I’ve worked at SwiftMobile Solutions across a codebase spanning around 30 repositories. My work includes two corporate websites and the Widely VoIP app. I also completed the UX Career Accelerator at King’s College London.
               </p>
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">

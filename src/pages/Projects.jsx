@@ -1,3 +1,4 @@
+import { Development } from '../components/SkillsSnapshot';
 import DemoInvite from '../components/DemoInvite';
 import { designPortfolio } from '../portfolioLinks';
 import React from 'react';
@@ -104,7 +105,6 @@ export function Work() {
       <h2 className="text-3xl font-semibold">My work at SwiftMobile Solutions</h2>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
         Over three years, I’ve worked across the web and mobile codebase, which spans around 30 repositories.
-        I use Android Studio for Android development and Xcode for iOS.
       </p>
       <div className="grid md:grid-cols-3 gap-5">
         {work.map(({ title, area, description, links }) => (
@@ -121,6 +121,7 @@ export function Work() {
           </article>
         ))}
       </div>
+      <div className="mt-6"><Development /></div>
       <DemoInvite />
       <div className="flex flex-wrap gap-5 mt-6">
       <a href={designPortfolio} target="_blank" rel="noopener noreferrer" className="underline">UX portfolio on Canva ↗</a>
