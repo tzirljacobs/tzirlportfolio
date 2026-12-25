@@ -1,3 +1,4 @@
+import DemoInvite from '../components/DemoInvite';
 import { designPortfolio } from '../portfolioLinks';
 import React from 'react';
 import { Link } from 'react-router-dom';
@@ -120,10 +121,10 @@ export function Work() {
           </article>
         ))}
       </div>
+      <DemoInvite />
       <div className="flex flex-wrap gap-5 mt-6">
       <a href={designPortfolio} target="_blank" rel="noopener noreferrer" className="underline">UX portfolio on Canva ↗</a>
       <Link to="/projects/ai-comparator" className="underline">AI tool comparator</Link>
-      <a href="https://cycleaway.vercel.app/demo" className="underline">Try CycleAway ↗</a>
       <Link to="/projects/cycleaway" className="underline">CycleAway project details</Link>
       </div>
     </section>

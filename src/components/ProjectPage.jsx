@@ -15,6 +15,7 @@ const getProjectIcon = (type) => {
 export default function ProjectPage({
   title,
   overview,
+  children,
   type,
   sections = [],
   technologies = [],
@@ -43,6 +44,7 @@ export default function ProjectPage({
           <p className="text-lg mb-4">{overview}</p>
         </div>
 
+        {children}
         {/* Dynamic Sections */}
         {sections.map((section, index) => (
           <div key={index} className="mb-8">

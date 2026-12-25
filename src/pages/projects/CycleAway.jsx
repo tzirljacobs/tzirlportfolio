@@ -1,3 +1,4 @@
+import DemoInvite from '../../components/DemoInvite';
 import React from 'react';
 import ProjectPage from '../../components/ProjectPage';
 
@@ -8,10 +9,6 @@ export default function CycleAway() {
     overview:
       'A full-stack React app built from scratch for managing a cycle rental service with real-time customer and employee dashboards.',
     sections: [
-      {
-        title: 'Try a rental',
-        content: 'Choose a bike, sign up as a fictional rider and confirm a simulated booking. No email or card is required. Your demo bookings stay in this tab. Cancel a rental or select Reset demo to start again.',
-      },
       {
         title: 'Key Features',
         type: 'list',
@@ -29,10 +26,7 @@ export default function CycleAway() {
     images: [
       { url: '/projects/cycleaway/demo.jpg', caption: 'Interactive demo with sample bikes and simulated checkout' },
       { url: '/projects/cycleaway/booking.jpg', caption: 'Find bikes by location and rental dates' }],
-    liveLink: 'https://cycleaway.vercel.app/demo',
-    liveLinkText: 'Try the CycleAway demo',
-
   };
 
-  return <ProjectPage {...projectData} />;
+  return <ProjectPage {...projectData}><DemoInvite /></ProjectPage>;
 }
