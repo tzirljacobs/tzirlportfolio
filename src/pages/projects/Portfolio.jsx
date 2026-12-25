@@ -38,17 +38,9 @@ export default function Portfolio() {
       'Lucide Icons',
       'Responsive Design',
     ],
-    githubLink: 'https://github.com/tzirljacobs/dev-portfolio',
-    images: [
-      {
-        url: '/projects/portfolio/home.jpg',
-        caption: 'Responsive homepage design',
-      },
-      {
-        url: '/projects/portfolio/projects.jpg',
-        caption: 'Projects showcase page',
-      },
-    ],
+    liveLinkText: 'View source on GitHub',
+    liveLink: 'https://github.com/tzirljacobs/dev-portfolio',
+
   };
 
   return <ProjectPage {...projectData} />;

@@ -1,3 +1,4 @@
+import { designPortfolio } from '../portfolioLinks';
 import React from 'react';
 import { Link } from 'react-router-dom';
 
@@ -18,13 +19,6 @@ export default function Projects() {
       link: '/projects/cycleaway',
     },
     {
-      title: 'MatrixEH Business Website',
-      description:
-        'A responsive WordPress site with complete branding and design system, from requirements gathering to client handoff.',
-      technologies: 'WordPress · Figma · UX',
-      link: '/projects/matrixeh',
-    },
-    {
       title: 'Creative Navy UX Team Project',
       description:
         'A collaborative UX design sprint with Creative Navy, focusing on research synthesis and user flow validation.',
@@ -38,6 +32,12 @@ export default function Projects() {
       technologies: 'UX Process · Personas · Prototyping · Testing',
       link: '/projects/ux-case-study',
     },
+    {
+      title: 'Developer Portfolio',
+      description: 'I built this site in React with reusable project pages and responsive layouts.',
+      technologies: 'React · Tailwind CSS',
+      link: '/projects/portfolio',
+    },
   ];
 
   return (
@@ -46,51 +46,22 @@ export default function Projects() {
         Projects
       </h1>
 
+      <Work />
+      <h2 className="text-2xl font-semibold text-navy mb-6">Other projects</h2>
       <div className="space-y-6">
-        {/* Add this card at the start of your projects grid */}
-        <div className="bg-white rounded-lg shadow p-6 flex flex-col h-full">
-          <h3 className="text-xl font-semibold mb-2">Developer Portfolio</h3>
-          <p className="mb-4 flex-grow">
-            Built this portfolio website from scratch using React and Tailwind
-            CSS. Features responsive design, reusable components, and modern
-            development practices. The site itself demonstrates my approach to
-            clean code and intuitive user experience.
-          </p>
-          <div className="flex flex-col gap-2">
-            <span className="text-accent font-medium text-sm">
-              React · Tailwind CSS · React Router
-            </span>
-            <div className="flex gap-4 text-sm">
-              <Link
-                to="/projects/portfolio"
-                className="text-navy hover:text-accent underline"
-              >
-                Read More
-              </Link>
-              <a
-                href="https://github.com/tzirljacobs/dev-portfolio"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-navy hover:text-accent underline"
-              >
-                View Source
-              </a>
-            </div>
-          </div>
-        </div>
         {projects.map((project, index) => (
           <div key={index} className="bg-white rounded-lg shadow p-6">
             <h2 className="text-2xl font-semibold text-navy mb-2">
               {project.title}
             </h2>
             <p className="text-gray-600 mb-4">{project.description}</p>
-            <div className="flex justify-between items-center">
-              <span className="text-accent font-medium text-sm">
+            <div className="flex flex-wrap gap-3 justify-between items-center">
+              <span className="text-navy font-medium text-sm">
                 {project.technologies}
               </span>
               <Link
                 to={project.link}
-                className="bg-accent text-white px-4 py-2 rounded hover:bg-accent/90 transition-colors"
+                className="bg-accent text-navy shrink-0 px-4 py-2 rounded hover:bg-accent/90 transition-colors"
               >
                 Read More
               </Link>
@@ -99,5 +70,61 @@ export default function Projects() {
         ))}
       </div>
     </div>
+  );
+}
+
+const work = [
+  {
+    title: 'Widely VoIP',
+    area: 'Mobile app',
+    links: [['Widely web app sign-in', 'https://webapp.widely-mobile.com/login']],
+    description: 'I contributed to Widely’s app for making voice calls over the internet.',
+  },
+  {
+    title: 'Widely',
+    links: [['Visit Widely', 'https://widely-mobile.com/en/']],
+    area: 'Corporate website',
+    description: 'I helped build the site where visitors can explore Widely’s SIM and eSIM options and compare international rates.',
+  },
+  {
+    title: 'SwiftMobile Solutions',
+    links: [
+      ['Visit Swift Platform', 'https://swiftmobilesolutions.com/'],
+      ['Partner portal sign-in', 'https://portal.swiftmobilesolutions.com/login'],
+    ],
+    area: 'Corporate website',
+    description: 'I contributed to the corporate website. Today it introduces Swift Platform to mobile network operators.',
+  },
+];
+
+export function Work() {
+  return (
+    <section className="max-w-5xl mx-auto py-12 px-4 text-navy">
+      <h2 className="text-3xl font-semibold">My work at SwiftMobile Solutions</h2>
+      <p className="mt-3 mb-7 max-w-2xl text-slate-600">
+        Over three years, I’ve worked across the web and mobile codebase, which spans around 30 repositories.
+        I use Android Studio for Android development and Xcode for iOS.
+      </p>
+      <div className="grid md:grid-cols-3 gap-5">
+        {work.map(({ title, area, description, links }) => (
+          <article key={title} className="flex flex-col rounded-xl bg-white border border-slate-200 border-t-4 border-t-accent p-6 shadow-sm">
+            <p className="text-xs uppercase tracking-widest font-semibold text-teal-700">{area}</p>
+            <h3 className="text-xl font-semibold mt-3 mb-2">{title}</h3>
+            <p className="text-slate-600 flex-1">{description}</p>
+            <div className="mt-5 flex flex-col gap-3 text-sm font-semibold">
+              {links.map(([label, url]) => (
+                <a key={url} href={url} target="_blank" rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-teal-700">{label} ↗</a>
+              ))}
+            </div>
+          </article>
+        ))}
+      </div>
+      <div className="flex flex-wrap gap-5 mt-6">
+      <a href={designPortfolio} target="_blank" rel="noopener noreferrer" className="underline">UX portfolio on Canva ↗</a>
+      <Link to="/projects/ai-comparator" className="underline">AI tool comparator</Link>
+      <Link to="/projects/cycleaway" className="underline">CycleAway</Link>
+      </div>
+    </section>
   );
 }

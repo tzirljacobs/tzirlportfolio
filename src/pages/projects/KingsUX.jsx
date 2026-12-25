@@ -22,27 +22,7 @@ export default function KingsUX() {
       },
     ],
     technologies: ['UX Research', 'Wireframes', 'Usability Testing'],
-    liveLink:
-      'https://www.figma.com/proto/8gaQqzZDCV7Aa8fdIYXUOe/Design03_Team1_KCL_EP_FinalSubmission?node-id=954-10347&starting-point-node-id=954%3A10347&t=lVZXuL2FFZ0hzkCl-1',
-    liveLinkText: 'View Prototype',
-    images: [
-      {
-        url: '/projects/kings-ux/wireflows.jpg',
-        caption: 'User flow diagrams and wireflows',
-      },
-      {
-        url: '/projects/kings-ux/research.jpg',
-        caption: 'Research synthesis and findings',
-      },
-      {
-        url: '/projects/kings-ux/prototype.jpg',
-        caption: 'Interactive prototype screens',
-      },
-      {
-        url: '/projects/kings-ux/testing.jpg',
-        caption: 'Usability testing results and iterations',
-      },
-    ],
+
   };
 
   return <ProjectPage {...projectData} />;

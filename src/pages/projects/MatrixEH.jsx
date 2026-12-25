@@ -24,24 +24,7 @@ export default function MatrixEH() {
     ],
     technologies: ['WordPress', 'Figma', 'UX Design'],
     liveLink: 'https://matrixeh.com',
-    images: [
-      {
-        url: '/projects/matrixeh/homepage.jpg',
-        caption: 'Responsive homepage design with brand elements',
-      },
-      {
-        url: '/projects/matrixeh/services.jpg',
-        caption: 'Services page showcasing business offerings',
-      },
-      {
-        url: '/projects/matrixeh/design-system.jpg',
-        caption: 'Design system and brand guidelines',
-      },
-      {
-        url: '/projects/matrixeh/mobile.jpg',
-        caption: 'Mobile-optimized navigation and layout',
-      },
-    ],
+
   };
 
   return <ProjectPage {...projectData} />;

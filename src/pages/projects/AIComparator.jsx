@@ -38,18 +38,10 @@ export default function AIComparator() {
       'Modern JavaScript',
       'Interactive UI',
     ],
+    images: [{ url: '/projects/ai-comparator/main.jpg', caption: 'Search and filter AI design tools' }],
     liveLink: 'https://ai-design-tools-comparator.vercel.app/',
 
-    images: [
-      {
-        url: '/projects/ai-comparator/main.jpg',
-        caption: 'Main comparison dashboard',
-      },
-      {
-        url: '/projects/ai-comparator/details.jpg',
-        caption: 'Detailed tool analysis view',
-      },
-    ],
+
   };
 
   return <ProjectPage {...projectData} />;

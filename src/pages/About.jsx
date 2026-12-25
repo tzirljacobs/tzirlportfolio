@@ -78,12 +78,10 @@ export default function About() {
             </div>
             <div>
               <h3 className="text-xl font-semibold text-navy mb-2">
-                Full Stack Development
+                SwiftMobile Solutions · Full-stack and mobile development
               </h3>
               <p className="text-slate-600 mb-4">
-                Advanced to full stack development, focusing on React, Node.js,
-                and modern databases. Building user-centered applications that
-                combine technical excellence with intuitive design. Recently
+                For the past three years I’ve worked at SwiftMobile Solutions across a codebase spanning around 30 repositories. My work includes two corporate websites and the Widely VoIP app. I use Android Studio and Xcode for mobile development, alongside my full-stack web work. I also completed the UX Career Accelerator at King’s College London. Recently
                 completed the UX Career Accelerator at King's College London to
                 deepen my understanding of user experience design.
               </p>

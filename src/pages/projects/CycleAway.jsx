@@ -22,25 +22,9 @@ export default function CycleAway() {
       },
     ],
     technologies: ['React', 'Supabase', 'PostgreSQL'],
+    images: [{ url: '/projects/cycleaway/booking.jpg', caption: 'Find bikes by location and rental dates' }],
     liveLink: 'https://cycleaway.vercel.app',
-    images: [
-      {
-        url: '/projects/cycleaway/dashboard.jpg',
-        caption: 'Main dashboard showing bike availability and bookings',
-      },
-      {
-        url: '/projects/cycleaway/booking.jpg',
-        caption: 'Booking interface with map location selection',
-      },
-      {
-        url: '/projects/cycleaway/admin.jpg',
-        caption: 'Admin dashboard for managing rentals and inventory',
-      },
-      {
-        url: '/projects/cycleaway/mobile.jpg',
-        caption: 'Mobile responsive view of the customer interface',
-      },
-    ],
+
   };
 
   return <ProjectPage {...projectData} />;

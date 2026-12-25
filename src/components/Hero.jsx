@@ -17,11 +17,10 @@ export default function Hero() {
         </h1>
 
         <p className="text-xl md:text-2xl text-softwhite mb-8 max-w-2xl mx-auto">
-          UX/Web Developer at a tech startup, bridging UX, design, and
-          full-stack development — powered by Python, React, SQL and AI tools
+          Full-stack and mobile developer at SwiftMobile Solutions. I build for the web, Android and iOS with a background in UX design.
         </p>
 
-        <div className="flex justify-center gap-4">
+        <div className="flex flex-wrap justify-center gap-4">
           <Link
             to="/projects"
             className="bg-accent text-navy font-medium px-8 py-3 rounded-lg hover:opacity-90 transition"

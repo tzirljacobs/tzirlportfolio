@@ -42,9 +42,9 @@ export default function SkillsSnapshot() {
             <Bot size={32} className="text-accent mb-3" />
             <h3 className="font-semibold mb-2">Tools</h3>
             <div className="text-sm text-center space-y-1">
-              <p>Git</p>
-              <p>AI Tools</p>
-              <p>VS Code</p>
+              <p>Android Studio · Xcode</p>
+              <p>Cursor · Copilot</p>
+              <p>Claude · Grok</p>
             </div>
           </div>
         </div>

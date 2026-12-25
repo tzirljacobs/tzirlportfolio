@@ -4,10 +4,10 @@ import { Globe, LayoutDashboard, Users2, Lightbulb } from 'lucide-react';
 
 const getProjectIcon = (type) => {
   const icons = {
-    fullstack: <Globe size={24} className="text-accent" />,
-    website: <LayoutDashboard size={24} className="text-accent" />,
-    ux: <Users2 size={24} className="text-accent" />,
-    research: <Lightbulb size={24} className="text-accent" />,
+    fullstack: <Globe size={24} className="text-navy" />,
+    website: <LayoutDashboard size={24} className="text-navy" />,
+    ux: <Users2 size={24} className="text-navy" />,
+    research: <Lightbulb size={24} className="text-navy" />,
   };
   return icons[type] || null;
 };
@@ -26,7 +26,7 @@ export default function ProjectPage({
     <div className="max-w-5xl mx-auto py-16 px-6">
       <Link
         to="/projects"
-        className="text-accent hover:text-navy mb-8 inline-block"
+        className="text-navy hover:text-navy mb-8 inline-block"
       >
         ← Back to Projects
       </Link>
@@ -63,7 +63,7 @@ export default function ProjectPage({
         {images.length > 0 && (
           <div className="mb-8">
             <h2 className="text-2xl font-semibold mb-4">Project Gallery</h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 gap-4">
               {images.map((image, index) => (
                 <div
                   key={index}
@@ -72,7 +72,7 @@ export default function ProjectPage({
                   <img
                     src={image.url}
                     alt={image.caption || `Project image ${index + 1}`}
-                    className="w-full h-64 object-cover"
+                    className="w-full h-auto"
                   />
                   {image.caption && (
                     <div className="p-2 bg-softwhite text-sm text-center">
@@ -92,7 +92,7 @@ export default function ProjectPage({
             {technologies.map((tech, index) => (
               <span
                 key={index}
-                className="bg-accent/10 text-accent px-3 py-1 rounded-full"
+                className="bg-accent/10 text-navy px-3 py-1 rounded-full"
               >
                 {tech}
               </span>
@@ -107,7 +107,7 @@ export default function ProjectPage({
               href={liveLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-accent text-white px-6 py-2 rounded-lg hover:bg-accent/90 transition-colors"
+              className="bg-accent text-navy px-6 py-2 rounded-lg hover:bg-accent/90 transition-colors"
             >
               {liveLinkText}
             </a>

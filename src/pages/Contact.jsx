@@ -9,7 +9,7 @@ export default function Contact() {
       </h1>
 
       <p className="text-xl text-center text-slate-600 mb-12 max-w-2xl mx-auto">
-        Currently working as a UX/Web Developer at a tech startup. Always happy
+        I’m always happy
         to connect and discuss technology, UX, or potential collaborations.
       </p>
 
@@ -89,8 +89,7 @@ export default function Contact() {
                 Current Status
               </h2>
               <p className="text-slate-600">
-                Currently working as a UX/Web Developer at a transport tech
-                startup. Open to connecting about technology and innovation.
+                I work across web and mobile applications at SwiftMobile Solutions.
               </p>
             </div>
           </div>

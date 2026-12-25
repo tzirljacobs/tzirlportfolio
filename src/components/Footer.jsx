@@ -40,7 +40,7 @@ export default function Footer() {
 
           {/* Copyright and Source */}
           <div className="text-sm text-slate-600 text-center">
-            <p className="mb-2">© 2024 Tzirl Jacobs. All rights reserved.</p>
+            <p className="mb-2">© {new Date().getFullYear()} Tzirl Jacobs. All rights reserved.</p>
             <p className="text-xs">
               Hand-coded with React & Tailwind CSS —{' '}
               <a
