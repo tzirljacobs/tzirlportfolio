@@ -24,7 +24,7 @@ export default function About() {
               Before moving into software, I headed the Art Department at a UK secondary school. Teaching taught me to break complex ideas into clear steps. I use that same skill when I design a user journey.
             </p>
             <p>
-              I completed the UX Career Accelerator at King’s College London. I use user research, journey maps and Figma prototypes to explore how people will move through a product. Usability tests and accessibility checks help me refine the interface.
+              During the UX Career Accelerator at King’s College London, I worked with Creative Navy on a UX design sprint. I use user research, journey maps and Figma prototypes to explore how people will move through a product. Usability tests and accessibility checks help me refine the interface.
             </p>
           </div>
         </div>
@@ -83,7 +83,7 @@ export default function About() {
                   ['Mobile development', 'I write Swift in Xcode for iOS and Kotlin in Android Studio for Android.'],
                   ['Quality assurance', 'I test new features, investigate bugs and fix issues in existing code.'],
                   ['App store releases', 'I’ve helped bring apps to the Apple App Store and Google Play, working with the team through testing, bug fixes and submission.'],
-                  ['Startup operations', 'I also helped the team set up its Amazon Seller account.'],
+                  ['Startup operations', 'I helped set up Widely’s Amazon Seller account so the team could sell eSIMs.'],
                 ].map(([area, detail]) => (
                   <div key={area}>
                     <dt className="font-semibold text-navy">{area}</dt>
@@ -127,12 +127,7 @@ export default function About() {
                 Head of Art Department
               </h3>
               <p className="text-slate-600 mb-4">
-                Led the Art Department at a UK secondary school, where I managed
-                curriculum development and conducted detailed exam analytics.
-                This experience with data analysis and pattern recognition
-                became invaluable in my transition to tech. Developed innovative
-                teaching methods and managed creative projects while maintaining
-                high academic standards.
+                I led the art teaching team at a UK secondary school, wrote the curriculum and analysed GCSE results. Teaching students to guide a viewer’s eye still informs my design work. On a busy screen, I use contrast to draw attention to the main action and spacing to group related choices.
               </p>
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">

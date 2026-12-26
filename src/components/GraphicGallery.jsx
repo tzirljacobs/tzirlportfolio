@@ -17,15 +17,15 @@ export default function GraphicGallery(){
   return <section id="graphic-design" className="mt-12 scroll-mt-24">
     <p className="eyebrow">Branding &amp; print</p>
     <h2 className="text-3xl font-semibold mt-2 mb-6">Graphic design gallery</h2>
-    <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+    <div className="grid grid-cols-3 md:grid-cols-6 gap-3">
       {designs.map(([src,name,category,description,color],i)=>
         <button key={src} className="group text-left flex flex-col" onClick={()=>{select(i);dialog.current.showModal();}}>
-          <span style={{backgroundColor:color}} className="relative w-full aspect-[4/5] rounded-xl flex items-center justify-center">
+          <span style={{backgroundColor:color}} className="relative w-full aspect-square rounded-xl flex items-center justify-center">
             <img loading="lazy" className="max-w-[82%] max-h-[84%] object-contain shadow-md motion-safe:transition-transform motion-safe:group-hover:scale-105" alt={description} src={'/design/'+src+'.jpg'}/>
-            <Maximize2 aria-hidden="true" size={16} className="absolute right-2 bottom-2"/>
+            <Maximize2 aria-hidden="true" size={13} className="absolute right-1 bottom-1"/>
           </span>
-          <strong className="mt-3">{name}</strong>
-          <span className="text-sm text-slate-600">{category}</span>
+          <strong className="mt-2 text-xs md:text-sm">{name}</strong>
+          <span className="sr-only">{category}</span>
         </button>)}
     </div>
     <dialog ref={dialog} aria-label="Graphic design gallery" className="m-auto rounded-xl w-[94vw] max-w-3xl bg-white p-4 text-navy backdrop:bg-black/75"

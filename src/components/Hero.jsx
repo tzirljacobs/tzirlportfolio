@@ -5,17 +5,20 @@ export default function Hero(){
   return <div className="frame">
     <section className="intro">
       <div>
-        <p className="eyebrow">Full-stack developer</p>
+        <p className="eyebrow">Full-stack developer · UI/UX designer</p>
         <h1>I design interfaces<br/>and <em>build the apps</em><br/>behind them.</h1>
-        <p className="lede">I design and build web, iOS and Android apps. My background in art and UX guides the layout of each screen. I also write the code that connects those screens to APIs and databases.</p>
+        <p className="lede">I build web, iOS and Android products, from the first wireframe to the APIs behind each screen. Years leading a school art department shaped how I use contrast, spacing and colour to make the next step clear.</p>
         <div className="flex flex-wrap items-center gap-5">
           <a className="explore" href="#work">Explore my work ↓</a>
           <Link className="underline" to="/contact">Get in touch</Link>
         </div>
       </div>
-      <a href="https://cycleaway.vercel.app/demo" className="showcase">
-        <img src="/projects/cycleaway/demo.jpg" alt="CycleAway bike rental interface"/>
-        <span>CycleAway <u>Try the live demo ↗</u></span>
+      <a href="#widely" className="showcase">
+        <div className="flex justify-center gap-4">
+          <img src="/projects/widely/calls.png" alt="Widely call history" />
+          <img src="/projects/widely/keypad.png" alt="Widely dialler" />
+        </div>
+        <span>Widely Mobile <u>See my role ↓</u></span>
       </a>
     </section>
     <div className="numbers">

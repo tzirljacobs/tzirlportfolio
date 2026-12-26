@@ -1,3 +1,4 @@
+import Widely from '../components/Widely';
 import { Development } from '../components/SkillsSnapshot';
 
 import GraphicGallery from '../components/GraphicGallery';
@@ -5,29 +6,6 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 
 export default function Projects() {
-  const projects = [
-    {
-      title: 'Creative Navy UX Team Project',
-      description:
-        'A collaborative UX design sprint with Creative Navy, focusing on research synthesis and user flow validation.',
-      technologies: 'UX Research · Wireframes · Usability Testing',
-      link: '/projects/kings-ux',
-    },
-    {
-      title: 'HabitHero · UX case study',
-      description:
-        'A comprehensive portfolio showcasing the complete UX design process across three key phases.',
-      technologies: 'UX Process · Personas · Prototyping · Testing',
-      link: '/projects/ux-case-study',
-    },
-    {
-      title: 'Developer Portfolio',
-      description: 'I built this site in React with reusable project pages and responsive layouts.',
-      technologies: 'React · Tailwind CSS',
-      link: '/projects/portfolio',
-    },
-  ];
-
   return (
     <div className="max-w-5xl mx-auto py-16 px-6">
       <h1 className="text-4xl font-bold text-navy mb-10 text-center">
@@ -35,44 +13,17 @@ export default function Projects() {
       </h1>
 
       <Work />
-      <h2 className="text-2xl font-semibold text-navy mb-6">Other projects</h2>
-      <div className="space-y-6">
-        {projects.map((project, index) => (
-          <div key={index} className="bg-white rounded-lg shadow p-6">
-            <h2 className="text-2xl font-semibold text-navy mb-2">
-              {project.title}
-            </h2>
-            <p className="text-gray-600 mb-4">{project.description}</p>
-            <div className="flex flex-wrap gap-3 justify-between items-center">
-              <span className="text-navy font-medium text-sm">
-                {project.technologies}
-              </span>
-              <Link
-                to={project.link}
-                className="bg-accent text-navy shrink-0 px-4 py-2 rounded hover:bg-accent/90 transition-colors"
-              >
-                Read More
-              </Link>
-            </div>
-          </div>
-        ))}
-      </div>
+      <Link className="underline" to="/projects/portfolio">How I built this portfolio →</Link>
     </div>
   );
 }
 
 const work = [
   {
-    title: 'Widely VoIP',
-    area: 'Mobile app',
-    links: [['Widely web app sign-in', 'https://webapp.widely-mobile.com/login']],
-    description: 'I design and build features for the calling app, test them on iOS and Android, and resolve issues before release.',
-  },
-  {
-    title: 'Widely',
+    title: 'Widely website',
     links: [['Visit Widely', 'https://widely-mobile.com/en/']],
     area: 'Corporate website',
-    description: 'I helped build the site where visitors can explore Widely’s SIM and eSIM options and compare international rates.',
+    description: 'I helped build the site where travellers compare SIM and eSIM options and check international rates. I also helped set up Widely’s Amazon Seller account to sell eSIMs.',
   },
   {
     title: 'SwiftMobile Solutions',
@@ -81,7 +32,7 @@ const work = [
       ['Partner portal sign-in', 'https://portal.swiftmobilesolutions.com/login'],
     ],
     area: 'Corporate website',
-    description: 'I contributed to the corporate website. Today it introduces Swift Platform to mobile network operators.',
+    description: 'I worked on the corporate website for SwiftMobile Solutions. The site now shows mobile operators how to offer coverage across networks.',
   },
 ];
 
@@ -93,7 +44,8 @@ export function Work() {
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
         For three years, I’ve designed and built features for Widely and Swiftcom across iOS, Android and the web. I work in Swift and Kotlin on mobile and use React, Python, SQL and REST APIs across a codebase of around 30 repositories.
       </p>
-      <div className="grid md:grid-cols-3 gap-5">
+      <Widely />
+      <div className="grid md:grid-cols-2 gap-5">
         {work.map(({ title, area, description, links }) => (
           <article key={title} className="flex flex-col rounded-xl bg-white border border-slate-200 border-t-4 border-t-accent p-6 shadow-sm">
             <p className="text-xs uppercase tracking-widest font-semibold text-teal-700">{area}</p>
@@ -108,7 +60,23 @@ export function Work() {
           </article>
         ))}
       </div>
-      <div className="mt-6"><Development /></div>
+
+      <section className="my-10 grid md:grid-cols-2 gap-6">
+        <div className="rounded-2xl p-7 bg-[#f5e6dc]">
+          <p className="eyebrow">Visual design</p>
+          <h2 className="text-2xl font-semibold mt-3">Web Design &amp; Development</h2>
+          <p className="my-4">I design and build responsive websites, from initial concepts and wireframes through to polished, functional experiences. My approach combines visual design, usability and technical implementation, choosing the right platform for each project.</p>
+          <p className="mb-4 text-sm"><strong>Tools &amp; platforms</strong><br />React · WordPress · Wix · Figma · HTML · CSS · JavaScript</p>
+          <Link className="block underline font-semibold mb-3" to="/projects/matrixeh">See the MatrixEH case study →</Link>
+          <Link className="underline" to="/about#fine-art">Explore my fine art background →</Link>
+        </div>
+        <article className="rounded-2xl p-7 bg-[#e3e8f3]">
+          <p className="eyebrow">UX work experience · London</p>
+          <h2 className="text-2xl font-semibold mt-3">Creative Navy</h2>
+          <p className="my-4">Through King’s College London’s UX Career Accelerator, I worked with London UX agency Creative Navy on a team design sprint. I turned research findings into user flows and Figma prototypes, then tested the flows with users.</p>
+          <Link className="underline font-semibold" to="/projects/kings-ux">My role in the design sprint →</Link>
+        </article>
+      </section>
       <h2 className="text-3xl font-semibold mt-12 mb-6">Interactive projects</h2>
       <div className="grid md:grid-cols-2 gap-6">
         {[
@@ -137,25 +105,12 @@ export function Work() {
         ))}
       </div>
 
-      <section className="my-10 grid md:grid-cols-2 gap-6">
-        <div className="rounded-2xl p-7 bg-[#f5e6dc]">
-          <p className="eyebrow">Visual design</p>
-          <h2 className="text-2xl font-semibold mt-3">Web Design &amp; Development</h2>
-          <p className="my-4">I design and build responsive websites, from initial concepts and wireframes through to polished, functional experiences. My approach combines visual design, usability and technical implementation, choosing the right platform for each project.</p>
-          <p className="mb-4 text-sm"><strong>Tools &amp; platforms</strong><br />React · WordPress · Wix · Figma · HTML · CSS · JavaScript</p>
-          <Link className="block underline font-semibold mb-3" to="/projects/matrixeh">See the MatrixEH case study →</Link>
-          <Link className="underline" to="/about#fine-art">Explore my fine art background →</Link>
-        </div>
-        <div className="rounded-2xl p-7 bg-[#e3e8f3]">
-          <p className="eyebrow">UX research &amp; design</p>
-          <h2 className="text-2xl font-semibold mt-3">HabitHero</h2>
-          <p className="my-4">What happens to a draft when you tap Cancel? A fitness app prototype revealed how a single button label can leave people guessing.</p>
-          <div className="flex gap-4 flex-wrap font-semibold underline">
-            <Link to="/projects/ux-case-study">Explore HabitHero →</Link>
-            <Link to="/projects/kings-ux">Creative Navy case study →</Link>
-          </div>
-        </div>
-      </section>
+      <article className="mt-8">
+        <p className="eyebrow">Usability testing · HabitHero</p>
+        <h2 className="text-2xl font-semibold my-3">What happens to a draft when you tap Cancel?</h2>
+        <Link className="underline font-semibold" to="/projects/ux-case-study">Explore the fitness app case study →</Link>
+      </article>
+      <div className="mt-6"><Development /></div>
       <GraphicGallery />
       <section className="mt-12 mb-12 border-y border-teal-900/20 py-8">
         <p className="eyebrow">Published writing · Medium</p>

@@ -37,7 +37,8 @@ body {background:#faf9f3;color:#073e42;font-family:Arial,sans-serif}
 .explore{font:bold 15px Arial;border-radius:40px;background:#073e42;color:white;padding:16px 24px}
 .explore:hover{background:#167366}
 .showcase{display:block;min-width:0;background:#b6e3d7;border-radius:24px;overflow:hidden;padding:42px 0 25px}
-.showcase img{width:95%;margin-left:8%;box-shadow:0 12px 30px #14463e38;border-radius:10px;transform:rotate(-4deg)}
+.showcase img{width:33%;max-width:174px;box-shadow:0 12px 30px #14463e38;border-radius:10px;transform:rotate(-4deg)}
+.showcase img:last-child{transform:rotate(4deg) translateY(10px)}
 .showcase span{margin:38px 24px 0;font-weight:bold}
 .numbers{border-top:1px solid #b9cbc7;flex-wrap:wrap}
 .numbers strong{margin-right:7px}
