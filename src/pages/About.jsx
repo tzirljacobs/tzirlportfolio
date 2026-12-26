@@ -24,7 +24,7 @@ export default function About() {
               Before moving into software, I headed the Art Department at a UK secondary school. Teaching taught me to break complex ideas into clear steps. I use that same skill when I design a user journey.
             </p>
             <p>
-              I completed the UX Career Accelerator at King’s College London. Today I combine that training with hands-on development across web, Android and iOS.
+              I completed the UX Career Accelerator at King’s College London. I use user research, journey maps and Figma prototypes to explore how people will move through a product. Usability tests and accessibility checks help me refine the interface.
             </p>
           </div>
         </div>
@@ -106,11 +106,7 @@ export default function About() {
                 Web Design & WordPress Development
               </h3>
               <p className="text-slate-600 mb-4">
-                First step into tech through web design and WordPress
-                development, creating custom websites and digital solutions.
-                This experience provided a strong foundation in web technologies
-                and client communication, while honing my eye for design and
-                user experience.
+                I studied web design at The Bold Edge and worked as a freelance web designer in 2022–23. My experience includes WordPress, Wix and custom development. For MatrixEH, I translated a client brief into wireframes and a responsive WordPress site.
               </p>
               <div className="flex flex-wrap gap-2">
                 <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">
