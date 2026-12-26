@@ -141,8 +141,9 @@ export function Work() {
       <section className="my-10 grid md:grid-cols-2 gap-6">
         <div className="rounded-2xl p-7 bg-[#f5e6dc]">
           <p className="eyebrow">Visual design</p>
-          <h2 className="text-2xl font-semibold mt-3">Web design</h2>
-          <p className="my-4">My web design experience spans custom development, WordPress and Wix. For MatrixEH, I took the site from a moodboard and wireframes to responsive layouts in WordPress.</p>
+          <h2 className="text-2xl font-semibold mt-3">Web Design &amp; Development</h2>
+          <p className="my-4">I design and build responsive websites, from initial concepts and wireframes through to polished, functional experiences. My approach combines visual design, usability and technical implementation, choosing the right platform for each project.</p>
+          <p className="mb-4 text-sm"><strong>Tools &amp; platforms</strong><br />React · WordPress · Wix · Figma · HTML · CSS · JavaScript</p>
           <Link className="block underline font-semibold mb-3" to="/projects/matrixeh">See the MatrixEH case study →</Link>
           <Link className="underline" to="/about#fine-art">Explore my fine art background →</Link>
         </div>

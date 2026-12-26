@@ -103,22 +103,15 @@ export default function About() {
             </div>
             <div>
               <h3 className="text-xl font-semibold text-navy mb-2">
-                Web Design & WordPress Development
+                Web Design &amp; Development
               </h3>
               <p className="text-slate-600 mb-4">
-                I studied web design at The Bold Edge and worked as a freelance web designer in 2022–23. My experience includes WordPress, Wix and custom development. For MatrixEH, I translated a client brief into wireframes and a responsive WordPress site.
+                I studied web design at The Bold Edge and worked as a freelance web designer in 2022–23. For MatrixEH, I took a client brief from early wireframes to a responsive website, adapting the layout and navigation for desktop, tablet and mobile.
               </p>
-              <div className="flex flex-wrap gap-2">
-                <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">
-                  WordPress
-                </span>
-                <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">
-                  Web Design
-                </span>
-                <span className="px-3 py-1 bg-accent/10 text-accent rounded-full text-sm">
-                  Client Relations
-                </span>
-              </div>
+              <p className="text-sm text-slate-600">
+                <strong>Tools &amp; platforms</strong><br />
+                React · WordPress · Wix · Figma · HTML · CSS · JavaScript
+              </p>
             </div>
           </div>
 
