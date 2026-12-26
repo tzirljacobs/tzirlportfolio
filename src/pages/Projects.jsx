@@ -41,7 +41,7 @@ export default function Projects() {
         <h2 className="text-3xl font-semibold mb-4">Software &amp; Mobile</h2>
         <p className="eyebrow">SwiftMobile Solutions · Current role</p>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
-        For three years, I’ve designed and built features for Widely and Swiftcom across iOS, Android and the web. I work in Swift and Kotlin on mobile and use React, Python, SQL and REST APIs across a codebase of around 30 repositories.
+        I started at UVM Soft and moved with my team to SwiftMobile Solutions. I design and build features for Widely and Swiftcom across iOS, Android and the web. I work in Swift and Kotlin on mobile and use React, Python, SQL and REST APIs across a codebase of around 30 repositories.
       </p>
       <Widely />
       <div className="grid md:grid-cols-2 gap-6">

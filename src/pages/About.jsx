@@ -75,10 +75,10 @@ export default function About() {
             </div>
             <div>
               <h3 className="text-xl font-semibold text-navy mb-2">
-                SwiftMobile Solutions · Full-Stack Developer
+                Full-Stack Developer · UVM Soft → SwiftMobile Solutions
               </h3>
               <p className="text-slate-600 mb-4">
-                For the past three years I’ve worked on Widely and Swiftcom products in a codebase spanning around 30 repositories. I contribute to mobile apps, corporate websites and customer portals.
+                I began this role at UVM Soft. When SwiftMobile Solutions was formed, I moved with my team and continued in the same role. Over three years across both companies, I’ve worked on mobile apps, corporate websites and customer portals for Widely and Swiftcom across roughly 30 repositories.
               </p>
               <dl className="space-y-4 text-slate-700">
                 {[
