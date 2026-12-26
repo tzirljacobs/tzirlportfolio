@@ -199,8 +199,12 @@ export default function About() {
         <p className="eyebrow">Fine art</p>
         <h2 className="my-3 text-3xl font-semibold">Beyond the Code</h2>
         <p className="max-w-2xl text-lg leading-relaxed">
-          After many years teaching art and leading an art department, I still make my own work and regularly enter art competitions. When I design a screen, I think about the same things I do when I make art — where the eye lands first, how colour guides it, and where to leave space.
+          I’m a practising fine artist. I regularly enter art competitions and show my paintings in gallery exhibitions. Years of teaching art and leading an art department shaped how I design interfaces. Whether I’m painting a portrait or designing a screen, I think about where the eye lands first, how colour guides it and where to leave space.
         </p>
+        <a className="mt-5 inline-block font-semibold underline underline-offset-4"
+          href="https://www.instagram.com/tzirl_jacobs_art/" target="_blank" rel="noopener noreferrer">
+          View my artwork on Instagram ↗
+        </a>
       </section>
     </div>
   );
