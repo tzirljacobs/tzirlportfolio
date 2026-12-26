@@ -24,7 +24,7 @@ export default function About() {
               Before moving into software, I headed the Art Department at a UK secondary school. Teaching taught me to break complex ideas into clear steps. I use that same skill when I design a user journey.
             </p>
             <p>
-              During the UX Career Accelerator at King’s College London, I worked with Creative Navy on a UX design sprint. I use user research, journey maps and Figma prototypes to explore how people will move through a product. Usability tests and accessibility checks help me refine the interface.
+              In 2023, I completed the King’s College London UX Design Career Accelerator with <strong>Distinction</strong>. The programme was presented in collaboration with FourthRev. As part of the programme, I worked with Creative Navy on a UX design sprint. I use user research, journey maps and Figma prototypes to explore how people will move through a product. Usability tests and accessibility checks help me refine the interface.
             </p>
           </div>
         </div>

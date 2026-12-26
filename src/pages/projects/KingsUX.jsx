@@ -6,7 +6,7 @@ export default function KingsUX() {
     title: 'Creative Navy · UX design sprint',
     type: 'ux',
     overview:
-      "I gained industry experience with Creative Navy, a London UX design agency, through the UX Career Accelerator at King’s College London. Our team worked from research findings to a testable prototype.",
+      "I gained industry experience with Creative Navy, a London UX design agency, through the King’s College London UX Design Career Accelerator, presented in collaboration with FourthRev. I completed the programme with Distinction in 2023. Our team worked from research findings to a testable prototype.",
     sections: [
       {
         title: 'From research to structure',

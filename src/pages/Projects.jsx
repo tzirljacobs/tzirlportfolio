@@ -73,7 +73,8 @@ export function Work() {
         <article className="rounded-2xl p-7 bg-[#e3e8f3]">
           <p className="eyebrow">UX work experience · London</p>
           <h2 className="text-2xl font-semibold mt-3">Creative Navy</h2>
-          <p className="my-4">Through King’s College London’s UX Career Accelerator, I worked with London UX agency Creative Navy on a team design sprint. I turned research findings into user flows and Figma prototypes, then tested the flows with users.</p>
+          <p className="mt-2 font-semibold text-sm">King’s College London · Distinction · 2023</p>
+          <p className="my-4">During the UX Design Career Accelerator, presented in collaboration with FourthRev, I worked with Creative Navy, a London UX agency, on a team design sprint. I turned research findings into user flows and Figma prototypes, then tested the flows with users.</p>
           <Link className="underline font-semibold" to="/projects/kings-ux">My role in the design sprint →</Link>
         </article>
       </section>
