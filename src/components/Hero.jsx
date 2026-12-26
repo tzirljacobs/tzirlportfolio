@@ -5,7 +5,7 @@ export default function Hero(){
   return <div className="frame">
     <section className="intro">
       <div>
-        <p className="eyebrow">Full-stack developer · UI/UX designer</p>
+        <p className="eyebrow hero-roles"><span>Full-Stack Developer</span> · <span>UI/UX Designer</span> <span>· AI-Driven Development</span></p>
         <h1>A designer’s eye.<br/><em>A developer’s mind.</em></h1>
         <p className="lede">I design and build web, iOS and Android apps. I use AI to explore layouts, prototype ideas and debug code, drawing on three years in software development and a background in art and UX.</p>
         <p className="mb-5 text-sm"><strong>Certificate of Higher Education (CertHE)</strong> · The Open University</p>
