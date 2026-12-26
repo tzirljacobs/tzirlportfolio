@@ -82,7 +82,7 @@ export default function About() {
                   ['Backend development', 'I work with Python, SQL and REST APIs to connect interfaces to services and data.'],
                   ['Mobile development', 'I write Swift in Xcode for iOS and Kotlin in Android Studio for Android.'],
                   ['Quality assurance', 'I test new features, investigate bugs and fix issues in existing code.'],
-                  ['App store releases', 'I helped prepare submissions for Google Play and the Apple App Store, including recording demonstrations of the apps.'],
+                  ['App store releases', 'I’ve helped bring apps to the Apple App Store and Google Play, working with the team through testing, bug fixes and submission.'],
                   ['Startup operations', 'I also helped the team set up its Amazon Seller account.'],
                 ].map(([area, detail]) => (
                   <div key={area}>

@@ -66,7 +66,7 @@ const work = [
     title: 'Widely VoIP',
     area: 'Mobile app',
     links: [['Widely web app sign-in', 'https://webapp.widely-mobile.com/login']],
-    description: 'I worked on the calling app’s interface and features, tested changes and fixed bugs on mobile.',
+    description: 'I design and build features for the calling app, test them on iOS and Android, and resolve issues before release.',
   },
   {
     title: 'Widely',
@@ -91,8 +91,7 @@ export function Work() {
       <p className="eyebrow mb-2">Current role · Full-stack developer</p>
       <h2 className="text-3xl font-semibold">SwiftMobile Solutions</h2>
       <p className="mt-3 mb-7 max-w-2xl text-slate-600">
-        For the past three years, I’ve designed and built features for Widely and Swiftcom across web, Android and iOS. My work spans UX/UI design, React, Python, SQL and REST APIs in a codebase of around 30 repositories.
-        I also test features, fix bugs and record app demonstrations for Google Play and Apple App Store submissions.
+        For three years, I’ve designed and built features for Widely and Swiftcom across iOS, Android and the web. I work in Swift and Kotlin on mobile and use React, Python, SQL and REST APIs across a codebase of around 30 repositories.
       </p>
       <div className="grid md:grid-cols-3 gap-5">
         {work.map(({ title, area, description, links }) => (
