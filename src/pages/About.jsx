@@ -40,6 +40,10 @@ export default function About() {
               <h3 className="font-semibold text-navy">Quick Facts</h3>
               <ul className="text-sm space-y-2 text-slate-600">
                 <li className="flex items-center gap-2">
+                  <GraduationCap size={16} className="text-accent shrink-0" />
+                  <span><strong>Certificate of Higher Education (CertHE)</strong><br />The Open University</span>
+                </li>
+                <li className="flex items-center gap-2">
                   <GraduationCap size={16} className="text-accent" />
                   Former Head of Art Department
                 </li>

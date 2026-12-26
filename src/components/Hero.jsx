@@ -6,25 +6,25 @@ export default function Hero(){
     <section className="intro">
       <div>
         <p className="eyebrow">Full-stack developer · UI/UX designer</p>
-        <h1>I design interfaces<br/>and <em>build the apps</em><br/>behind them.</h1>
-        <p className="lede">I build web, iOS and Android products, from the first wireframe to the APIs behind each screen. Years leading a school art department shaped how I use contrast, spacing and colour to make the next step clear.</p>
+        <h1>A designer’s eye.<br/><em>A developer’s mind.</em></h1>
+        <p className="lede">I design and build web, iOS and Android apps. I use AI to explore layouts, prototype ideas and debug code, drawing on three years in software development and a background in art and UX.</p>
+        <p className="mb-5 text-sm"><strong>Certificate of Higher Education (CertHE)</strong> · The Open University</p>
         <div className="flex flex-wrap items-center gap-5">
           <a className="explore" href="#work">Explore my work ↓</a>
           <Link className="underline" to="/contact">Get in touch</Link>
         </div>
       </div>
-      <a href="#widely" className="showcase">
-        <div className="flex justify-center gap-4">
-          <img src="/projects/widely/calls.png" alt="Widely call history" />
-          <img src="/projects/widely/keypad.png" alt="Widely dialler" />
+      <div className="showcase">
+        <div className="devices">
+          <a href="https://cycleaway.vercel.app/demo" className="laptop"><img src="/projects/cycleaway/demo.jpg" alt="Try the CycleAway bike rental demo" /></a>
+          <a href="#widely" className="phone"><img src="/projects/widely/keypad.png" alt="Explore my work on Widely Mobile" /></a>
         </div>
-        <span>Widely Mobile <u>See my role ↓</u></span>
-      </a>
+        <span><a href="https://cycleaway.vercel.app/demo">CycleAway ↗</a><a href="#widely">Widely Mobile ↓</a></span>
+      </div>
     </section>
     <div className="numbers">
-      <span><strong>3 years</strong> in software development</span>
-      <span><strong>UX/UI</strong> design and prototyping</span>
-      <span><strong>3 platforms</strong> Web, iOS and Android</span>
+      <strong>AI-assisted design &amp; development</strong>
+      <span>Claude · Cursor · ChatGPT · Codex · GitHub Copilot · Grok</span>
     </div>
   </div>;
 }

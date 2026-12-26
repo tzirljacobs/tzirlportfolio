@@ -37,8 +37,14 @@ body {background:#faf9f3;color:#073e42;font-family:Arial,sans-serif}
 .explore{font:bold 15px Arial;border-radius:40px;background:#073e42;color:white;padding:16px 24px}
 .explore:hover{background:#167366}
 .showcase{display:block;min-width:0;background:#b6e3d7;border-radius:24px;overflow:hidden;padding:42px 0 25px}
-.showcase img{width:33%;max-width:174px;box-shadow:0 12px 30px #14463e38;border-radius:10px;transform:rotate(-4deg)}
-.showcase img:last-child{transform:rotate(4deg) translateY(10px)}
+.devices{position:relative;aspect-ratio:1.52}
+.laptop,.phone{position:absolute;background:#17282b;padding:1.2%;border-radius:5% / 7%;box-shadow:0 16px 30px #14463e45;transition:rotate .3s}
+.laptop{left:7%;width:77%;top:5%;rotate:-5deg}
+.laptop:after{content:"";position:absolute;left:-6%;bottom:-3%;width:112%;height:4%;background:linear-gradient(#eee,#909b9f);border-radius:0 0 12px 12px}
+.phone{width:23%;right:7%;bottom:0;rotate:6deg;border-radius:16% / 8%;padding:.85%}
+.phone img{border-radius:13% / 6%}
+.devices a:hover,.devices a:focus-visible{rotate:0deg}
+.showcase a{text-decoration:underline;text-underline-offset:4px}
 .showcase span{margin:38px 24px 0;font-weight:bold}
 .numbers{border-top:1px solid #b9cbc7;flex-wrap:wrap}
 .numbers strong{margin-right:7px}
@@ -50,8 +56,7 @@ body {background:#faf9f3;color:#073e42;font-family:Arial,sans-serif}
 .bg-navy .text-accent{color:#b6e3d7}
 :focus-visible{outline:3px solid #ba541d;outline-offset:4px}
 @media(prefers-reduced-motion:no-preference){
-  .showcase img{transition:transform .35s}
-  .showcase:is(:hover,:focus-visible) img{transform:rotate(-1deg)}
+  .devices a{transition:none}
 }
 @media(max-width:800px){
   .intro{display:block;padding:32px 0}
