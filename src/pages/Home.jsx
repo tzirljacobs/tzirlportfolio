@@ -1,3 +1,4 @@
+import UXQualification from '../components/UXQualification';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Hero from '../components/Hero';
@@ -13,10 +14,7 @@ const highlights = [
   },
   {
     title: 'Creative Navy', category: 'UX design sprint',
-    visual: <div className="bg-[#e3e8f3] h-full grid place-content-center text-center">
-      <span className="font-serif text-4xl italic">Distinction</span>
-      <span className="text-sm mt-2">King’s College London · 2023</span>
-    </div>,
+    visual: <UXQualification compact />,
     summary: 'I worked with London UX agency Creative Navy to turn research into a Figma prototype and test how people moved through it.',
     action: 'Explore the sprint', to: '/projects/kings-ux',
   },

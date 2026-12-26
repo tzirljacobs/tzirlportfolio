@@ -1,3 +1,4 @@
+import UXQualification from '../../components/UXQualification';
 import React from 'react';
 import ProjectPage from '../../components/ProjectPage';
 
@@ -21,5 +22,5 @@ export default function KingsUX() {
 
   };
 
-  return <ProjectPage {...projectData} />;
+  return <ProjectPage {...projectData}><UXQualification /></ProjectPage>;
 }
